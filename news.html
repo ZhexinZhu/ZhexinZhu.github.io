@@ -15,8 +15,17 @@
     .timeline-date {font-weight:normal;font-size:1em;margin-bottom:2px;color:#333;}
     .timeline-content {margin-left:10px;display:flex;flex-direction:column;align-items:flex-start;}
     .timeline-content p {font-family:"Georgia","Times New Roman",serif;font-weight:400;font-size:1em;line-height:1.6;text-align:left;color:#555;margin:0 0 10px 0;max-width:1200px;}
-    .timeline-content img {width:300px;max-width:100%;height:auto;border-radius:6px;display:block;margin:0;}
-  </style>
+        .timeline-content img {
+  width: auto;
+  height: auto;
+  max-width: min(100%, 400px);
+  max-height: 400px;
+  object-fit: contain;
+  border-radius: 6px;
+  display: block;
+  margin: 0 0 10px;
+}
+</style>
 
 </head>
 <body>
@@ -46,6 +55,25 @@
 </p>
     </ul>
     <div class="timeline">
+
+      <div class="timeline-item">
+  <div class="timeline-date">November 2026</div>
+  <div class="timeline-content">
+    <p>Dr. Zhu delivered a seminar entitled “SWI/SNF Complexes, Stem Cell Identity and Pediatric Cancer” at Shanghai Children's Medical Center.</p>
+    <img src="images/202611_zhu_report.jpg" alt="Dr. Zhu's seminar at Shanghai Children's Medical Center">
+  </div>
+</div>
+
+      <div class="timeline-item">
+  <div class="timeline-date">August 2026</div>
+  <div class="timeline-content">
+    <p>Dr. Zhu attended the inaugural meeting of the St. Jude China Alumni Association.</p>
+    <img src="images/20260815_zhu_stjude中国校友会成立大会.jpg" alt="St. Jude China Alumni Association inaugural meeting">
+    <img src="images/20260815_zhu_stjude中国校友会成立大会2.jpg" alt="St. Jude China Alumni Association gathering">
+  </div>
+</div>
+
+
       <div class="timeline-item">
         <div class="timeline-date">July 2026</div>
         <div class="timeline-content">
